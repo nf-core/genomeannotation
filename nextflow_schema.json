@@ -581,7 +581,7 @@
                     "fa_icon": "fas fa-users-cog"
                 }
             }
-        },
+        }
     },
     "allOf": [
         {
